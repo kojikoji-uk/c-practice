@@ -1,6 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
-/*時給計算（深夜時給考慮）*/
+
 int main(void) {
     int jikyu;      // 時給
     double in,out, night,lunch;   // 働いた時間
